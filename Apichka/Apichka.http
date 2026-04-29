@@ -1,0 +1,6 @@
+@Apichka_HostAddress = http://localhost:5267
+
+GET {{Apichka_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
